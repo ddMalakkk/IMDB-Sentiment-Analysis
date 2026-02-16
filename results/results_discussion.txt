@@ -1,0 +1,21 @@
+Model Performance Discussion
+
+1. Performance Metrics:
+   - Final Test Accuracy: 76.63%
+   - The model successfully classified 3,800 out of 4,959 test reviews correctly.
+   - This performance is significantly better than a random guess (50%), confirming that the VADER and TextBlob lexicon scores are strong predictors of sentiment.
+
+2. Confusion Matrix Analysis:
+   - True Positives (Positive reviews predicted correctly): 1,971
+   - True Negatives (Negative reviews predicted correctly): 1,829
+   - The model is slightly better at identifying Positive reviews than Negative ones.
+   - False Positives (612) and False Negatives (547) are relatively balanced, meaning the model isn't heavily biased toward one class.
+
+3. Loss Curve Observation:
+   - Starting Loss: around 0.94
+   - Final Loss: around 0.48
+   - The loss curve shows a sharp decrease in the first 250 epochs and then stabilizes. This indicates that the Gradient Descent algorithm successfully converged and found an optimal set of weights for the features.
+
+4. Limitations:
+   - The model relies entirely on two scalar scores (VADER and TextBlob).
+   - It likely fails on reviews that require context, such as sarcasm ("Great, another rainy day") or mixed reviews ("The acting was great but the plot was terrible"), where a single polarity score might be misleading.

@@ -1,0 +1,2 @@
+Test Accuracy: 0.7663
+Final Loss: 0.4810
